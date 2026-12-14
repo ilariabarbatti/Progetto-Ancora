@@ -6,7 +6,7 @@ const navbarTemplate = `
     >
       <div class="navbar-start flex-none gap-4 lg:gap-[60px]">
         <a class="flex shrink-0 items-center gap-[5px] text-base-content" href="./index.html" aria-label="Ancora, pagina iniziale">
-          <img src="./src/assets/ancora-mark.svg" width="28" height="27" alt="" />
+          <img src="./src/assets/img/ancora-mark.svg" width="28" height="27" alt="" />
           <span class="font-titolo text-[27px] font-semibold leading-none">ancora</span>
         </a>
 
