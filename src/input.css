@@ -1,2 +1,42 @@
-@import 'tailwindcss';
+@import "tailwindcss";
 @plugin 'daisyui';
+
+@plugin "daisyui/theme" {
+  name: "ancora-light";
+  default: false;
+  prefersdark: false;
+  color-scheme: "light";
+  --color-base-100: oklch(98.8% 0.008 61.5);
+  --color-base-200: oklch(98.8% 0.008 61.5);
+  --color-base-300: oklch(98.8% 0.008 61.5);
+  --color-base-content: oklch(31.7% 0 0);
+  --color-primary: oklch(45.9% 0.137 266.4);
+  --color-primary-content: oklch(98.8% 0.008 61.5);
+  --color-secondary: oklch(78.5% 0.133 113.4);
+  --color-secondary-content: oklch(31.7% 0 0);
+  --color-accent: oklch(45.9% 0.137 266.4);
+  --color-accent-content: oklch(98.8% 0.008 61.5);
+  --color-neutral: oklch(98.8% 0.008 61.5);
+  --color-neutral-content: oklch(31.7% 0 0);
+  --color-info: oklch(78.5% 0.133 113.4);
+  --color-info-content: oklch(31.7% 0 0);
+  --color-success: oklch(76% 0.177 163.223);
+  --color-success-content: oklch(31.7% 0 0);
+  --color-warning: oklch(82% 0.189 84.429);
+  --color-warning-content: oklch(31.7% 0 0);
+  --color-error: oklch(57% 0.245 27.325);
+  --color-error-content: oklch(98.8% 0.008 61.5);
+  --radius-selector: 1rem;
+  --radius-field: 1rem;
+  --radius-box: 1rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 1;
+}
+
+@theme {
+  --font-sans: "Albert Sans", sans-serif;
+  --font-titolo: "Newsreader", serif;
+}
