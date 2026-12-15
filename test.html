@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test</title>
+    <link rel="stylesheet" href="./css/globals.css">
+</head>
+
+<body>
+    <header class="fixed top-4 inset-x-4 z-50">
+        <div class="navbar bg-base-100 rounded-full shadow-sm px-6 min-h-14">
+            <div class="navbar-start gap-8">
+                <a href="./index.html" class="flex items-center">
+                    <img src="./src/assets/svg/logo.svg" alt="Ancora" class="h-7 w-auto" />
+                </a>
+
+                <ul class="menu menu-horizontal hidden lg:flex gap-2 p-0">
+                    <li><a href="./chip.html">Chip</a></li>
+                    <li><a href="./terapia.html">Terapia</a></li>
+                    <li><a href="./vision.html">Vision</a></li>
+                    <li><a href="./supporto.html">Supporto</a></li>
+                </ul>
+            </div>
+            <div class="navbar-end gap-4 ">
+                <a href="./login.html" class="hidden lg:inline font-semibold text-sm">Login</a>
+                <a href="./attivazione.html" class="hidden lg:flex btn btn-primary rounded-full">Attiva Ancora</a>
+
+                <div class="dropdown dropdown-end lg:hidden static">
+                    <div tabindex="0" role="button" class="btn btn-ghost btn-circle">
+                        <svg aria-label="Menu" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
+                        </svg>
+                    </div>
+                    <ul
+                        tabindex="-1"
+                        class="menu dropdown-content absolute inset-x-0 top-full mt-2 w-full bg-base-100 rounded-3xl shadow-sm p-4 gap-1 z-10 text-center">
+                        <li><a href="./chip.html" class="justify-center">Chip</a></li>
+                        <li><a href="./terapia.html" class="justify-center">Terapia</a></li>
+                        <li><a href="./vision.html" class="justify-center">Vision</a></li>
+                        <li><a href="./supporto.html" class="justify-center">Supporto</a></li>
+                        <li><a href="./login.html" class="justify-center font-bold">Login</a></li>
+                        <li class="flex items-center"><a href="./attivazione.html" class="btn btn-primary rounded-full justify-center w-fit mt-2 px-8">Attiva Ancora</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+</body>
+
+</html>

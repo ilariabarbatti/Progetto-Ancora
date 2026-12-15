@@ -4,6 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./css/globals.css",
     "dev": "tailwindcss -i ./src/input.css -o ./css/globals.css --watch"
   },
   "keywords": [],
