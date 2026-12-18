@@ -7,12 +7,12 @@
     <link rel="stylesheet" href="./css/globals.css">
 </head>
 
-<body>
+<body class="min-h-screen flex flex-col">
     <header class="fixed top-4 inset-x-4 z-50">
         <div class="navbar bg-base-100 rounded-full shadow-sm px-6 min-h-14">
             <div class="navbar-start gap-8">
                 <a href="./index.html" class="flex items-center">
-                    <img src="./src/assets/svg/logo.svg" alt="Ancora" class="h-7 w-auto" />
+                    <img src="./src/assets/svg/logo_blackinstosh.svg" alt="Ancora" class="h-7 w-auto" />
                 </a>
 
                 <ul class="menu menu-horizontal hidden lg:flex gap-2 p-0">
@@ -46,6 +46,69 @@
             </div>
         </div>
     </header>
+
+    <main class="flex-1 pt-24 px-6">
+        Contenuto
+    </main>
+
+    <footer class="bg-base-content text-base-100 px-6 py-8 lg:px-14">
+
+        <div class="flex flex-col items-center gap-1 text-center lg:items-start lg:text-left">
+            <p class="text-xs lg:text-sm">Vuoi parlare con noi?</p>
+            <a href="mailto:info@ancora.it" class="text-base lg:text-2xl">info@ancora.it</a>
+        </div>
+
+        <div class="h-px bg-base-100 my-6 lg:my-10"></div>
+
+        <div class="flex flex-col items-center gap-8 lg:flex-row lg:justify-between lg:items-end">
+
+            <img src="./src/assets/svg/logo_snow.svg" alt="Ancora" class="w-40 lg:w-full lg:max-w-xl" />
+
+            <div class="flex flex-col items-center gap-8 lg:items-end">
+                <ul class="grid grid-cols-2 gap-x-12 gap-y-4 text-center text-xs lg:grid-flow-col lg:grid-rows-3 lg:gap-x-10 lg:gap-y-1 lg:text-right lg:text-sm">
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./terapia.html">Terapia</a></li>
+                    <li><a href="./chip.html">Chip</a></li>
+                    <li><a href="./supporto.html">Supporto</a></li>
+                    <li><a href="./vision.html">Vision</a></li>
+                    <li><a href="./attivazione.html">Attivazione</a></li>
+                </ul>
+
+                <ul class="flex items-center gap-6 lg:gap-4">
+                    <li>
+                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <img src="./src/assets/svg/linkedin.svg" alt="" class="h-6 w-auto lg:h-5" />
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <img src="./src/assets/svg/instagram.svg" alt="" class="h-6 w-auto lg:h-5" />
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <img src="./src/assets/svg/facebook.svg" alt="" class="h-6 w-auto lg:h-5" />
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                            <img src="./src/assets/svg/tiktok.svg" alt="" class="h-6 w-auto lg:h-5" />
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="flex flex-col items-center gap-4 mt-8 text-xs lg:flex-row lg:justify-between lg:mt-10 lg:text-sm">
+            <ul class="flex flex-wrap justify-center gap-x-4 gap-y-1">
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Termini di Servizio</a></li>
+                <li><a href="#">Cookie Policy</a></li>
+            </ul>
+            <p class="lg:block">© 2026 Ancora. All rights reserved</p>
+        </div>
+
+    </footer>
 </body>
 
 </html>
